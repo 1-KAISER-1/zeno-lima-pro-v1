@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Notes Pro</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>⚡ZENO </h2>
+    <h2>[lima pro v1]</h2>
+<br>
+    <button onclick="run('summarize')">Summarize</button>
+    <button onclick="run('keypoints')">Key Points</button>
+    <button onclick="run('questions')">Questions</button>
+    <button onclick="run('flashcards')">Flashcards</button>
+    <button onclick="run('simplify')">Simplify</button>
+    <button onclick="run('explain')">Explain</button>
+
+    <button onclick="saveNote()">💾 Save</button>
+    <button onclick="loadNotes()">📂 Notes</button>
+
+    <label class="file-btn">
+  📁 Choose File
+    <input type="file" onchange="uploadFile(event)">
+    </label>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <h1>AI Notes Dashboard</h1>
+
+    <textarea id="input" placeholder="Paste text or upload file..."></textarea>
+
+    <div id="output" class="output"></div>
+
+    <div id="flashcards" class="flashcards"></div>
+
+    <div id="notesList" class="notes"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
